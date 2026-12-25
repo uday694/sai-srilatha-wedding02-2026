@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CA. Sai Markandeya Reddy &amp; Srilatha — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Noto+Sans+Telugu:wght@400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background Wedding Music -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="assets/bg-music.mp3" type="audio/mpeg" />
+  </audio>
+  <button id="music-toggle" class="music-toggle" aria-label="Toggle background music" title="Play / Mute Music">
+    <span id="music-icon">♪</span>
+  </button>
+
+  <!-- Floating Lanterns Background Layer -->
+  <div id="lantern-container" aria-hidden="true"></div>
+
+  <!-- PLEATED CURTAIN OPENING OVERLAY -->
+  <div id="curtain-overlay" class="curtain-overlay">
+    <div class="curtain curtain-left">
+      <div class="curtain-trim"></div>
+    </div>
+    <div class="curtain curtain-right">
+      <div class="curtain-trim"></div>
+    </div>
+    <div class="center-divider"></div>
+    <button id="open-btn" class="tap-seal" aria-label="Tap to open invitation">
+      <span class="seal-top">|| శ్రీ గణేశాయ నమః ||</span>
+      <span class="seal-text">TAP TO OPEN</span>
+      <span class="seal-sub">PULL CURTAIN</span>
+    </button>
+  </div>
+
+  <!-- HERO SECTION WITH FULL RADHA-KRISHNA BACKGROUND & HANDWRITING ANIMATION -->
+  <header id="hero" class="hero">
+    <div class="hero-content">
+      <p class="telugu-mantra fade-in-hero">శ్రీరస్తు &nbsp;|&nbsp; శుభమస్తు &nbsp;|&nbsp; అవిఘ్నమస్తు</p>
+      <p class="eyebrow fade-in-hero">We solicit your gracious presence</p>
+      <h1 class="couple-title">
+        <span id="groom-write" class="write-text"></span>
+        <span id="amp-write" class="amp write-amp">&amp;</span>
+        <br />
+        <span id="bride-write" class="write-text"></span>
+      </h1>
+      <p class="subtitle fade-in-hero-late">ARE GETTING MARRIED</p>
+    </div>
+    <a href="#invite" class="scroll-pill fade-in-hero-late">SCROLL DOWN ↓</a>
+  </header>
+
+  <!-- INVITATION NOTE -->
+  <section id="invite" class="invite section reveal-on-scroll">
+    <div class="elephants-icon">🐘 ❤️ 🐘</div>
+    <p class="invite-text">
+      We solicit your gracious presence with family and friends on the auspicious occasion of the marriage of our elder son.<br />
+      Your presence, love and blessings will make this celebration truly memorable ❤️
+    </p>
+  </section>
+
+  <!-- MEET THE COUPLE -->
+  <section id="couple" class="section reveal-on-scroll">
+    <p class="eyebrow">Getting to Know Us</p>
+    <h2 class="section-title">Meet The Couple</h2>
+    <p class="section-sub">Two hearts, one beautiful journey together</p>
+
+    <div class="couple-grid">
+      <div class="person-card reveal-on-scroll delay-1">
+        <div class="arch-frame">
+          <img src="assets/couple/groom.jpg" onerror="this.src='https://placehold.co/300x380/F5EFE6/6E2C3B?text=Groom+Photo'" alt="CA. Sai Markandeya Reddy" />
+        </div>
+        <p class="role">THE GROOM</p>
+        <h3 class="person-name">Chi. CA. Sai Markandeya Reddy</h3>
+        <p class="parents">Elder Son of Sri Pulusu Rami Reddy &amp; Smt. Koteswarama</p>
+      </div>
+
+      <div class="person-card reveal-on-scroll delay-2">
+        <div class="arch-frame">
+          <img src="assets/couple/bride.jpg" onerror="this.src='https://placehold.co/300x380/F5EFE6/6E2C3B?text=Bride+Photo'" alt="Srilatha" />
+        </div>
+        <p class="role">THE BRIDE</p>
+        <h3 class="person-name">Chi. La. Sow. Srilatha</h3>
+        <p class="parents">D/o Sri Chilukuri Appi Reddy &amp; Smt. Yegamma<br />R/o Kolagutla Vill., Durgi Mandal, Palnadu Dist.</p>
+      </div>
+    </div>
+
+    <blockquote class="couple-quote reveal-on-scroll">
+      "Two hearts, one beautiful journey, tied with a sacred thread and a garland of jasmine."
+    </blockquote>
+  </section>
+
+  <!-- OUR FAMILIES -->
+  <section id="families" class="section reveal-on-scroll">
+    <p class="eyebrow">With Love &amp; Blessings</p>
+    <h2 class="section-title">Our Families</h2>
+    <p class="section-sub">Two families, one celebration</p>
+
+    <div class="families-grid">
+      <div class="family-card reveal-on-scroll delay-1">
+        <img src="assets/families/pulusu-family.jpg" onerror="this.src='https://placehold.co/500x320/F5EFE6/6E2C3B?text=Pulusu+Family'" alt="The Pulusu Family" />
+        <p class="role">THE GROOM'S FAMILY</p>
+        <h3>The Pulusu Family</h3>
+        <p class="parents">Sri Pulusu Rami Reddy &amp; Smt. Koteswarama<br />Brother: Dr. Ajay Kumar Reddy</p>
+      </div>
+      <div class="family-card reveal-on-scroll delay-2">
+        <img src="assets/families/chilukuri-family.jpg" onerror="this.src='https://placehold.co/500x320/F5EFE6/6E2C3B?text=Chilukuri+Family'" alt="The Chilukuri Family" />
+        <p class="role">THE BRIDE'S FAMILY</p>
+        <h3>The Chilukuri Family</h3>
+        <p class="parents">Sri Chilukuri Appi Reddy &amp; Smt. Yegamma<br />Kolagutla Vill., Durgi Mandal, Palnadu Dist.</p>
+      </div>
+    </div>
+    <p class="invited-by reveal-on-scroll">With best compliments from: Near &amp; Dear</p>
+  </section>
+
+  <!-- SCRATCH CARD -->
+  <section id="scratch" class="section reveal-on-scroll">
+    <p class="eyebrow">A Little Surprise</p>
+    <h2 class="section-title">Block Your Calendar</h2>
+    <p class="section-sub">Scratch the golden card below to uncover the auspicious Sumuhurtham</p>
+
+    <div class="scratch-wrapper reveal-on-scroll delay-1">
+      <div class="scratch-reveal">
+        <p class="role">SUMUHURTHAM</p>
+        <h3 class="reveal-date">2nd January 2027</h3>
+        <p class="reveal-time">Saturday · 07:17 PM ("Karkataka Lagnam")</p>
+      </div>
+      <canvas id="scratch-canvas"></canvas>
+    </div>
+    <p class="swipe-hint">SWIPE ACROSS THE CARD</p>
+  </section>
+
+  <!-- COUNTDOWN -->
+  <section id="countdown" class="section reveal-on-scroll">
+    <p class="eyebrow">Counting Down</p>
+    <h2 class="section-title">The start of a beautiful journey...</h2>
+
+    <div class="timer-grid reveal-on-scroll delay-1">
+      <div class="timer-arch"><span id="days">00</span><small>DAYS</small></div>
+      <div class="timer-arch"><span id="hours">00</span><small>HOURS</small></div>
+      <div class="timer-arch"><span id="minutes">00</span><small>MINUTES</small></div>
+      <div class="timer-arch"><span id="seconds">00</span><small>SECONDS</small></div>
+    </div>
+
+    <button class="live-btn" onclick="showToast('Live stream link will appear here shortly!')">
+      ● WATCH LIVE
+    </button>
+    <p class="live-note">The live link will appear here shortly</p>
+  </section>
+
+  <!-- WEDDING FUNCTIONS -->
+  <section id="functions" class="section reveal-on-scroll">
+    <p class="eyebrow">Celebrations</p>
+    <h2 class="section-title">Wedding Functions</h2>
+    <p class="section-sub">We would love to see you at each of these</p>
+
+    <!-- Event 1: Sumuhurtham -->
+    <div class="event-row reveal-on-scroll">
+      <div class="arch-frame event-img">
+        <img src="assets/events/sumuhurtham.jpg" onerror="this.src='https://placehold.co/320x380/F5EFE6/6E2C3B?text=Sumuhurtham'" alt="Sumuhurtham" />
+      </div>
+      <div class="event-details">
+        <p class="role">CELEBRATION 01</p>
+        <h3 class="event-name">SUMUHURTHAM</h3>
+        <p class="telugu-sub">వివాహం (కర్కాటక లగ్నం)</p>
+        <p class="event-tagline">The sacred union, with the blessings of our elders.</p>
+        <p class="event-meta">📅 Sat, 2 Jan 2027 &nbsp;|&nbsp; ⏰ 07:17 PM</p>
+        <p class="event-meta">📍 Our Residence, Veldhurthy Vill. &amp; Mdl., Palnadu Dist.</p>
+        <div class="btn-group">
+          <a class="btn-primary" target="_blank" href="https://maps.app.goo.gl/83ihGdvYy7dKdHkc6?g_st=iw">Get Directions</a>
+          <a class="btn-outline" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=CA.+Sai+Markandeya+Reddy+%26+Srilatha+Wedding&dates=20270102T134700Z/20270102T173000Z&location=Our+Residence+Veldhurthy+Palnadu+Dist">Add to Calendar</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Event 2: Dinner -->
+    <div class="event-row reverse reveal-on-scroll">
+      <div class="arch-frame event-img">
+        <img src="assets/events/dinner.jpg" onerror="this.src='https://placehold.co/320x380/F5EFE6/6E2C3B?text=Dinner'" alt="Wedding Dinner" />
+      </div>
+      <div class="event-details">
+        <p class="role">CELEBRATION 02</p>
+        <h3 class="event-name">DINNER</h3>
+        <p class="telugu-sub">విందు</p>
+        <p class="event-tagline">Join us for a joyful feast with family and friends.</p>
+        <p class="event-meta">📅 Sat, 2 Jan 2027 &nbsp;|&nbsp; ⏰ 8:00 PM onwards</p>
+        <p class="event-meta">📍 Our Residence, Veldhurthy Vill. &amp; Mdl., Palnadu Dist.</p>
+        <div class="btn-group">
+          <a class="btn-primary" target="_blank" href="https://maps.app.goo.gl/83ihGdvYy7dKdHkc6?g_st=iw">Get Directions</a>
+          <a class="btn-outline" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=CA.+Sai+Markandeya+Reddy+%26+Srilatha+Wedding+Dinner&dates=20270102T143000Z/20270102T180000Z&location=Our+Residence+Veldhurthy+Palnadu+Dist">Add to Calendar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- VENUE LOCATION & QR SCANNER -->
+  <section id="venue" class="section reveal-on-scroll">
+    <p class="eyebrow">Find Your Way</p>
+    <h2 class="section-title">Venue Location</h2>
+    <p class="section-sub">Scan the QR code below or tap the button to open Google Maps</p>
+
+    <div class="venue-card reveal-on-scroll delay-1">
+      <div class="qr-frame">
+        <img src="assets/venue-qr.png" alt="Venue Location QR Code" />
+      </div>
+      <p class="role">SCAN FOR DIRECTIONS</p>
+      <p class="venue-address">Our Residence, Veldhurthy Vill. &amp; Mdl., Palnadu Dist.</p>
+      <a class="btn-primary venue-btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/83ihGdvYy7dKdHkc6?g_st=iw">
+        📍 Open in Google Maps
+      </a>
+    </div>
+  </section>
+
+  <!-- MEMORIES (ENGAGEMENT & WEDDING GALLERY) -->
+  <section id="memories" class="section reveal-on-scroll">
+    <p class="eyebrow">Captured Moments</p>
+    <h2 class="section-title">Engagement &amp; Memories</h2>
+    <p class="section-sub">Tap below to view our engagement photographs and highlight films</p>
+
+    <div class="memories-grid">
+      <div class="memory-card reveal-on-scroll delay-1" onclick="openLightbox('photo', 0)">
+        <div class="arch-thumb">
+          <img src="assets/engagement/engagement-1.jpg" onerror="this.src='https://placehold.co/300x220/F5EFE6/6E2C3B?text=Engagement+Photos'" alt="Engagement Photos" />
+        </div>
+        <p class="role">ENGAGEMENT GALLERY</p>
+        <h3>View Photos</h3>
+        <small>Our Engagement Moments</small>
+      </div>
+
+      <div class="memory-card reveal-on-scroll delay-2" onclick="openLightbox('video', 0)">
+        <div class="arch-thumb">
+          <img src="assets/videos/video-thumb.jpg" onerror="this.src='https://placehold.co/300x220/F5EFE6/6E2C3B?text=Video+Gallery'" alt="Videos" />
+        </div>
+        <p class="role">VIDEO GALLERY</p>
+        <h3>Watch Videos</h3>
+        <small>Highlight Films</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer reveal-on-scroll">
+    <p class="footer-quote">"Two souls, one heart, one beautiful journey."</p>
+    <h2 class="footer-names">CA. Sai Markandeya Reddy &amp; Srilatha</h2>
+    <p class="footer-sub">Thank you for being part of our celebration</p>
+    <p class="footer-meta">Saturday | 2nd Jan 2027 | 07:17 PM ("Karkataka Lagnam")</p>
+    <p class="footer-meta">Our Residence, Veldhurthy Vill. &amp; Mdl., Palnadu Dist.</p>
+    <div class="footer-photo">
+      <img src="assets/couple/couple-footer.jpg" onerror="this.src='https://placehold.co/360x420/0D2426/E6C27A?text=Couple+Portrait'" alt="CA. Sai Markandeya Reddy and Srilatha" />
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" class="lightbox hidden">
+    <button class="lb-close" onclick="closeLightbox()">×</button>
+    <button class="lb-nav lb-prev" onclick="changeSlide(-1)">❮</button>
+    <div id="lb-content" class="lb-content"></div>
+    <button class="lb-nav lb-next" onclick="changeSlide(1)">❯</button>
+    <div id="lb-counter" class="lb-counter"></div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
